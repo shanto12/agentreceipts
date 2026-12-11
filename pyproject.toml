@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentreceipts"
+version = "0.1.0"
+description = "A provenance graph for AI agent actions, on embedded Relate by Neo4j"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["relate-db"]
+
+[project.scripts]
+agentreceipts = "agentreceipts.cli:main"
+
+[tool.setuptools]
+packages = ["agentreceipts"]
